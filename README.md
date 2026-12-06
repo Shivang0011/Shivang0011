@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shivang0011/Shivang0011/main/art/header-dark.png">
-    <img src="https://raw.githubusercontent.com/Shivang0011/Shivang0011/main/art/header-light.png" alt="Shivang Gupta Banner" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shivang0011/Shivang0011/main/header-dark.png">
+    <img src="https://raw.githubusercontent.com/Shivang0011/Shivang0011/main/header-light.png" alt="Shivang Gupta Banner" width="100%">
   </picture>
 </p>
 
@@ -39,7 +39,7 @@
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/Shivang0011/Shivang0011/main/art/dev-avatar.png" width="180" alt="Developer illustration" />
+<img src="https://raw.githubusercontent.com/Shivang0011/Shivang0011/main/dev-avatar.png" width="180" alt="Developer illustration" />
 
 </td>
 
